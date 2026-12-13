@@ -1,31 +1,46 @@
-# pongx2
+pongx2
 
-Una variante doble del clásico Pong creada para **The MFG Gambler's Jam**, donde controlas dos paletas simultáneamente para mantener el juego en marcha.
+A double-paddle twist on the classic Pong made for The MFG Gambler's Jam, where you control two paddles at once to keep the game going.
+Play on itch.io
 
-## Jugar en itch.io
-- **Página del juego:** [https://lennuiq.itch.io/pongx2](https://lennuiq.itch.io/pongx2)
-- **Evento:** The MFG Gambler's Jam (Jame Gam / Hack Club)
+    Game page: https://lennuiq.itch.io/pongx2
 
-## Motor y herramientas
-- **Motor:** Godot Engine
-- **Lenguaje:** GDScript
-- **Arte y sprites:** LibreSprite
-- **Audio y efectos:** Generador de efectos de sonido retro (SFX)
+    Event: The MFG Gambler's Jam (Jame Gam / Hack Club)
 
-## Cómo ejecutarlo o compilarlo
-1. Clona o descarga este repositorio desde GitHub (botón verde **Code** > **Download ZIP**).
-2. Descomprime la carpeta en tu computadora.
-3. Abre **Godot Engine** y haz clic en **Importar** (*Import*).
-4. Selecciona el archivo `project.godot` dentro de la carpeta del proyecto y haz clic en **Importar y editar**.
-5. Presiona **F5** (o el botón de reproducir en la esquina superior derecha) para ejecutar el juego, o ve a **Proyecto > Exportar** para compilarlo.
+Engine and tools
 
-## Controles
-- **Paleta 1:** `A` (izquierda) / `D` (derecha)
-- **Paleta 2:** `Flecha Izquierda` / `Flecha Derecha`
+    Engine: Godot Engine
 
-## Créditos
-- **Programación, diseño, sprites y música:** lennuit
-- **Tipografía:** [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) (Google Fonts — Licencia SIL Open Font License)
+    Language: GDScript
 
-## Licencia
-El código y los recursos originales de este proyecto se distribuyen bajo la licencia **MIT**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
+    Art and sprites: LibreSprite
+
+    Audio and sound effects: jsfxr
+
+How to run or build it
+
+    Clone or download this repository from GitHub (green Code button > Download ZIP).
+
+    Extract the folder on your computer.
+
+    Open Godot Engine and click Import.
+
+    Select the project.godot file inside the project folder and click Import & Edit.
+
+    Press F5 (or the play button in the top right corner) to run the game, or go to Project > Export to build it.
+
+Controls
+
+    Paddle 1: A (left) / D (right)
+
+    Paddle 2: Left Arrow / Right Arrow
+
+Credits
+
+    Programming, design, sprites, and music: lennuit
+
+    Typography: Press Start 2P (https://fonts.google.com/specimen/Press+Start+2P) (Google Fonts — SIL Open Font License)
+
+License
+
+The code and original assets in this project are distributed under the MIT license. See the LICENSE file (LICENSE) for more details.
