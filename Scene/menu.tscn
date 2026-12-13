@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://br5vbiykyvcqr"]
+
+[ext_resource type="FontFile" uid="uid://cn6uhtla63v12" path="res://Fonts/Press_Start_2P/Press_Start_2P/PressStart2P-Regular.ttf" id="1_b23qx"]
+[ext_resource type="Script" uid="uid://cf0880vjo0dsl" path="res://Scene/menu.gd" id="1_eas8t"]
+
+[sub_resource type="Environment" id="Environment_eas8t"]
+background_mode = 3
+glow_enabled = true
+glow_intensity = 2.16
+glow_bloom = 0.2
+
+[node name="Control" type="Control" unique_id=446452528]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_eas8t")
+
+[node name="Button" type="Button" parent="." unique_id=1220381300]
+layout_mode = 0
+offset_left = 156.0
+offset_top = 181.0
+offset_right = 324.0
+offset_bottom = 221.0
+pivot_offset = Vector2(84, 20)
+theme_override_fonts/font = ExtResource("1_b23qx")
+theme_override_font_sizes/font_size = 32
+text = "play"
+
+[node name="Label" type="Label" parent="." unique_id=622351818]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 52.0
+offset_right = 460.0
+offset_bottom = 124.0
+pivot_offset = Vector2(216, 36)
+theme_override_fonts/font = ExtResource("1_b23qx")
+theme_override_font_sizes/font_size = 72
+text = "PONGX2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=55631470]
+environment = SubResource("Environment_eas8t")

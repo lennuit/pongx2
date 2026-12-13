@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://bswd328cusxn0"]
+
+[ext_resource type="Script" uid="uid://dhvlc77ug1skf" path="res://Scene/scene.gd" id="1_mjudt"]
+[ext_resource type="PackedScene" uid="uid://c3vdl8q15armt" path="res://Map/map.tscn" id="2_ns4im"]
+[ext_resource type="PackedScene" uid="uid://cld8gwk74lu7n" path="res://Entities/PlayerPaddles/PlayerPaddleLeft/player_paddle_left.tscn" id="3_nrji6"]
+[ext_resource type="PackedScene" uid="uid://btoybjloamhia" path="res://Entities/PlayerPaddles/PlayerPaddleRight/player_paddle_right.tscn" id="4_j8kel"]
+[ext_resource type="PackedScene" uid="uid://d0w32cgefdii8" path="res://Entities/AIPaddles/AIPaddleRight/ai_paddle_right.tscn" id="5_wxtpy"]
+[ext_resource type="PackedScene" uid="uid://dpj4yx7emcryx" path="res://Entities/Balls/BallRight/ball_right.tscn" id="6_v7lbr"]
+[ext_resource type="PackedScene" uid="uid://bq1g6uakjm4nq" path="res://Entities/Balls/BallLeft/ball_left.tscn" id="7_5t8m0"]
+[ext_resource type="FontFile" uid="uid://cn6uhtla63v12" path="res://Fonts/Press_Start_2P/Press_Start_2P/PressStart2P-Regular.ttf" id="8_ns4im"]
+[ext_resource type="Script" uid="uid://br31q016yf8py" path="res://Score/AIScore/ai_score.gd" id="9_nrji6"]
+[ext_resource type="Script" uid="uid://dgjmow0i1ev8j" path="res://Score/PlayerScore/player_score.gd" id="10_j8kel"]
+
+[sub_resource type="Environment" id="Environment_llfd1"]
+background_mode = 3
+glow_enabled = true
+glow_intensity = 4.6
+glow_bloom = 0.2
+
+[node name="Scene" type="Node2D" unique_id=1301703562 node_paths=PackedStringArray("ball_left", "ball_right", "map", "score")]
+script = ExtResource("1_mjudt")
+ball_left = NodePath("BallLeft")
+ball_right = NodePath("BallRight")
+map = NodePath("Map")
+score = NodePath("Score")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=435766862]
+environment = SubResource("Environment_llfd1")
+
+[node name="Map" parent="." unique_id=1476890948 instance=ExtResource("2_ns4im")]
+
+[node name="PlayerPaddleLeft" parent="." unique_id=647934290 instance=ExtResource("3_nrji6")]
+position = Vector2(129, 234)
+speed = 150.0
+
+[node name="PlayerPaddleRight" parent="." unique_id=2012654698 instance=ExtResource("4_j8kel")]
+position = Vector2(351, 234)
+speed = 150.0
+
+[node name="AIPaddleLeft" parent="." unique_id=1683239925 node_paths=PackedStringArray("ball") instance=ExtResource("5_wxtpy")]
+position = Vector2(129, 38)
+speed = 117.0
+deadzone = 10.0
+ball = NodePath("../BallLeft")
+
+[node name="AIPaddleRight" parent="." unique_id=1346807869 node_paths=PackedStringArray("ball") instance=ExtResource("5_wxtpy")]
+position = Vector2(351, 38)
+speed = 117.0
+deadzone = 8.0
+ball = NodePath("../BallRight")
+
+[node name="BallRight" parent="." unique_id=736444301 instance=ExtResource("6_v7lbr")]
+position = Vector2(351, 136)
+speed_increment = 8.0
+timer = 0.5
+
+[node name="BallLeft" parent="." unique_id=2013082277 instance=ExtResource("7_5t8m0")]
+position = Vector2(129, 136)
+speed_increment = 8.0
+
+[node name="Score" type="Control" parent="." unique_id=1478648500]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="AIScore" type="Label" parent="Score" unique_id=454734707]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 4.0
+offset_right = 153.0
+offset_bottom = 31.0
+theme_override_fonts/font = ExtResource("8_ns4im")
+theme_override_font_sizes/font_size = 8
+text = "SCORE: 0"
+vertical_alignment = 1
+script = ExtResource("9_nrji6")
+
+[node name="PlayerScore" type="Label" parent="Score" unique_id=1448807227]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 243.0
+offset_right = 153.0
+offset_bottom = 270.0
+theme_override_fonts/font = ExtResource("8_ns4im")
+theme_override_font_sizes/font_size = 8
+text = "SCORE: 0"
+vertical_alignment = 1
+script = ExtResource("10_j8kel")

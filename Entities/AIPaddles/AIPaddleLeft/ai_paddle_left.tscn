@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c7rdbutddlfoy"]
+
+[ext_resource type="Texture2D" uid="uid://7uthmgpcoa7k" path="res://Sprites/paddleAI.png" id="1_ejl70"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_llfd1"]
+size = Vector2(36, 1)
+
+[node name="AIPaddleLeft" type="CharacterBody2D" unique_id=235919038]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1971059377]
+texture = ExtResource("1_ejl70")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=855361114]
+position = Vector2(0, 2.5)
+shape = SubResource("RectangleShape2D_llfd1")

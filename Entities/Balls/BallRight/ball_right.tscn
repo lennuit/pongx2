@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dpj4yx7emcryx"]
+
+[ext_resource type="Texture2D" uid="uid://boirpvg70275h" path="res://Sprites/ball.png" id="1_naffw"]
+[ext_resource type="Script" uid="uid://ccasph073tfm6" path="res://Entities/Balls/BallRight/ball_right.gd" id="1_vkt21"]
+[ext_resource type="AudioStream" uid="uid://bvo3ayur2b4cd" path="res://Audio/audio.wav" id="3_puoxv"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_llfd1"]
+radius = 4.0
+
+[node name="BallRight" type="CharacterBody2D" unique_id=736444301 node_paths=PackedStringArray("audio")]
+script = ExtResource("1_vkt21")
+speed = 100.0
+audio = NodePath("AudioStreamPlayer")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2047963328]
+texture = ExtResource("1_naffw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=403654306]
+shape = SubResource("CircleShape2D_llfd1")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1969685863]
+stream = ExtResource("3_puoxv")
